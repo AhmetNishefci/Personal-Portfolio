@@ -1,129 +1,65 @@
-"use client";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { site } from "@/content/site";
 
-import Image from "next/image";
-import { motion } from "framer-motion";
-import Link from "next/link";
-import { BsArrowRight, BsLinkedin } from "react-icons/bs";
-import { HiDownload } from "react-icons/hi";
-import { FaGithubSquare, FaReact } from "react-icons/fa";
-import TypewritterComponent from "typewriter-effect";
-
-import Ahmet from "@/public/images/ahmet_nishefci.jpg";
-import { useSectionInView } from "@/hooks/useSectionInView";
-import { useActiveSection } from "@/hooks/useActiveSection";
-
-export const Intro = () => {
-  const { ref } = useSectionInView("Home", 0.5);
-  const { setActiveSection, setTimeOfLastClick } = useActiveSection();
-
+export function Intro() {
   return (
-    <section
-      ref={ref}
-      id="home"
-      className="mb-28 max-w-[50rem] text-center sm:mb-0 scroll-mt-[100rem]"
-    >
-      <div className="flex items-center justify-center">
-        <div className="relative">
-          <motion.div
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{
-              type: "tween",
-              duration: 0.2,
-            }}
-          >
-            <Image
-              src={Ahmet}
-              alt="Ahmet Nishefci"
-              width="192"
-              height="192"
-              quality="95"
-              priority={true}
-              className="h-24 w-24 rounded-full object-cover border-[0.35rem] border-white shadow-xl"
-            />
-          </motion.div>
-
-          <motion.span
-            className="absolute bottom-0 right-0 text-4xl"
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{
-              type: "spring",
-              stiffness: 125,
-              delay: 0.1,
-              duration: 0.7,
-            }}
-          >
-            👋
-          </motion.span>
+    <section className="hero container" id="home" aria-labelledby="hero-title">
+      <div className="hero-topline">
+        <p className="eyebrow">
+          <span className="status-dot" /> Full-Stack & AI Engineer
+        </p>
+        <span className="hero-location">
+          Based in Kosovo · Building globally
+        </span>
+      </div>
+      <p className="hero-name">Ahmet Nishefci</p>
+      <h1 id="hero-title">
+        I build production
+        <br className="desktop-break" /> software and{" "}
+        <span>
+          AI-powered
+          <br className="desktop-break" /> systems
+        </span>{" "}
+        end-to-end<span className="accent">.</span>
+      </h1>
+      <div className="hero-bottom">
+        <div>
+          <p className="hero-description">
+            Customer-facing products. Backend and data systems. Cloud
+            infrastructure, async workflows, mobile apps and agentic AI. From
+            architecture to production.
+          </p>
+          <div className="hero-actions">
+            <a href="#work" className="button button-primary">
+              View my work <ArrowDown size={17} aria-hidden="true" />
+            </a>
+            <a href="#contact" className="text-link">
+              Contact <ArrowUpRight size={16} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+        <div className="hero-aside">
+          <span className="eyebrow">Currently at AIOS</span>
+          <p>
+            Engineering across{" "}
+            <br />
+            the entire product.
+          </p>
+          <div className="social-links">
+            <a href={site.github} target="_blank" rel="noreferrer">
+              GitHub <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+            <a href={site.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </div>
-
-      <motion.h1
-        className="mb-10 mt-4 px-4 text-2xl font-medium !leading-[1.5] sm:text-4xl max-w-[730px]"
-        initial={{ opacity: 0, y: 100 }}
-        animate={{ opacity: 1, y: 0 }}
-      >
-        <span className="font-bold">Yo, I'm Ahmet 😎,</span> the Code
-        Conjurer🧙‍♂️. Passionate about transforming ideas 💡 into reality 🌐 with
-        <span className="font-bold">
-          <TypewritterComponent
-            options={{
-              strings: ["Javascript", "Typescript", "React", "Next.js", "Vue", "Node.js"],
-              autoStart: true,
-              loop: true,
-            }}
-          />
-        </span>
-        and a dash of magic ✨🪄. Crafting digital masterpieces 🎨 and
-        innovative solutions 🤔 is what drives me 💪.
-      </motion.h1>
-
-      <motion.div
-        className="flex flex-col sm:flex-row items-center justify-center gap-4 px-4 text-lg font-medium"
-        initial={{ opacity: 0, y: 100 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{
-          delay: 0.1,
-        }}
-      >
-        <Link
-          href="#contact"
-          className="group bg-gray-900/95 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-950 active:scale-105 transition"
-          onClick={() => {
-            setActiveSection("Contact");
-            setTimeOfLastClick(Date.now());
-          }}
-        >
-          Contact me here{" "}
-          <BsArrowRight className="opacity-70 group-hover:translate-x-1 transition" />
-        </Link>
-
-        <a
-          className="group bg-white/60 px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-white/80 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10"
-          href="/Ahmet_Nishefci_-_Software_Engineer.pdf"
-          download
-        >
-          Download My CV{" "}
-          <HiDownload className="opacity-60 group-hover:translate-y-1 transition" />
-        </a>
-
-        <a
-          className="bg-white/60 p-4 text-gray-700 hover:text-gray-950 flex hover:bg-white/80 items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://www.linkedin.com/in/ahmetnishefci/"
-          target="_blank"
-        >
-          <BsLinkedin />
-        </a>
-
-        <a
-          className="bg-white/60 p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 hover:bg-white/80 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://github.com/AhmetNishefci"
-          target="_blank"
-        >
-          <FaGithubSquare />
-        </a>
-      </motion.div>
+      <div className="hero-rule" aria-hidden="true">
+        <span>PRODUCT THINKING</span>
+        <div />
+        <span>SYSTEMS ENGINEERING</span>
+      </div>
     </section>
   );
-};
+}

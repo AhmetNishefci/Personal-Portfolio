@@ -1,47 +1,34 @@
 "use server";
 
-import React from "react";
-import { Resend } from "resend";
-import { validateString, getErrorMessage } from "@/lib/utils";
-import { EmailTemplate } from "@/templates/emailTemplate";
+import { createHash } from "node:crypto";
+import {
+  createContactLimiter,
+  deliverContact,
+  validateContact,
+  type ContactResult,
+} from "@/lib/contact";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const allowContact = createContactLimiter();
 
-export const sendEmail = async (formData: FormData) => {
-  const senderEmail = formData.get("senderEmail");
-  const message = formData.get("message");
-
-  // simple server-side validation
-  if (!validateString(senderEmail, 500)) {
+export async function sendEmail(formData: FormData): Promise<ContactResult> {
+  const validated = validateContact({
+    senderEmail: formData.get("senderEmail"),
+    message: formData.get("message"),
+    website: formData.get("website"),
+  });
+  if (!validated.ok) return validated.result;
+  const key = createHash("sha256")
+    .update(validated.fields.senderEmail.toLowerCase())
+    .digest("hex");
+  if (!allowContact(key))
     return {
-      error: "Invalid sender email",
+      status: "error",
+      message:
+        "Too many messages in a short time. Please try again in 10 minutes, or email me directly.",
     };
-  }
-  if (!validateString(message, 5000)) {
-    return {
-      error: "Invalid message",
-    };
-  }
-
-  let data;
-  try {
-    data = await resend.emails.send({
-      from: "Portfolio Contact Form <onboarding@resend.dev>",
-      to: "ahmetnishefcii@gmail.com",
-      subject: "Message from portfolio contact form",
-      reply_to: senderEmail,
-      react: React.createElement(EmailTemplate, {
-        message,
-        senderEmail,
-      }),
-    });
-  } catch (error: unknown) {
-    return {
-      error: getErrorMessage(error),
-    };
-  }
-
-  return {
-    data,
-  };
-};
+  return deliverContact(validated.fields, {
+    apiKey: process.env.RESEND_API_KEY,
+    from: process.env.CONTACT_FROM || "Ahmet Portfolio <onboarding@resend.dev>",
+    to: process.env.CONTACT_TO || "ahmetnishefcii@gmail.com",
+  });
+}

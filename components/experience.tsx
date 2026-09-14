@@ -1,68 +1,54 @@
-"use client";
-
-import React from "react";
-import {
-  VerticalTimeline,
-  VerticalTimelineElement,
-} from "react-vertical-timeline-component";
-import "react-vertical-timeline-component/style.min.css";
-
+import { experience } from "@/content/experience";
 import { SectionHeading } from "./sectionHeading";
-import { experiencesData } from "@/lib/data";
-import { useSectionInView } from "@/hooks/useSectionInView";
-import { useTheme } from "@/hooks/useTheme";
-
-export const Experience = () => {
-  const { ref } = useSectionInView("Experience");
-  const { theme } = useTheme();
-
+export function Experience() {
   return (
-    <section id="experience" ref={ref} className="scroll-mt-28 mb-28 sm:mb-40">
-      <SectionHeading>My experience 🤵</SectionHeading>
-      <VerticalTimeline lineColor="">
-        {experiencesData.map((item, index) => (
-          <React.Fragment key={index}>
-            <VerticalTimelineElement
-              contentStyle={{
-                background:
-                  theme === "light"
-                    ? "rgba(255, 255, 255, 0.6)"
-                    : "rgba(255, 255, 255, 0.05)",
-                boxShadow: "none",
-                border: `${
-                  theme === "dark"
-                    ? "2px solid rgb(147 197 253 / 0.5)"
-                    : "2px solid rgb(59 130 246 / 0.5)"
-                }`,
-                textAlign: "left",
-                padding: "1.3rem 2rem",
-                borderRadius: "1rem",
-              }}
-              contentArrowStyle={{
-                borderRight:
-                  theme === "light"
-                    ? "0.4rem solid #9ca3af"
-                    : "0.4rem solid rgba(255, 255, 255, 0.5)",
-              }}
-              date={item.date}
-              icon={item.icon}
-              iconStyle={{
-                background:
-                  theme === "light"
-                    ? "rgba(255, 255, 255, 0.8)"
-                    : "rgba(255, 255, 255, 0.15)",
-                fontSize: "1.5rem",
-              }}
-            >
-              <h3 className="font-semibold capitalize">{item.title}</h3>
-              <p className="font-normal !mt-0">{item.location}</p>
-              <p className="!mt-1 !font-normal text-gray-700 dark:text-white/75">
-                {item.description}
+    <section
+      id="experience"
+      className="section container"
+      aria-label="Professional experience"
+    >
+      <SectionHeading
+        number="02"
+        label="Experience"
+        title="Ownership, across the stack."
+      >
+        From client products to production healthcare{" "}
+        <br />
+        and agentic AI systems.
+      </SectionHeading>
+      <div className="experience-list">
+        {experience.map((role) => (
+          <article
+            className={`experience-row ${role.current ? "experience-current" : ""}`}
+            key={role.company}
+          >
+            <div className="experience-meta">
+              <p className="experience-period">{role.period}</p>
+              <h3>
+                {role.company}
+                {role.current && (
+                  <span className="status-dot" role="img" aria-label="Current role" />
+                )}
+              </h3>
+              <p className="role-title">{role.role}</p>
+            </div>
+            <div className="experience-content">
+              <p className="experience-summary">{role.summary}</p>
+              {role.highlights.length > 0 && (
+                <ul className="experience-highlights">
+                  {role.highlights.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+              )}
+              <p className="experience-stack">
+                <span className="sr-only">Technologies: </span>
+                {role.stack.join(" · ")}
               </p>
-            </VerticalTimelineElement>
-          </React.Fragment>
+            </div>
+          </article>
         ))}
-      </VerticalTimeline>
+      </div>
     </section>
   );
-};
+}
