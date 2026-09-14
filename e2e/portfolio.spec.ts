@@ -38,7 +38,7 @@ for (const width of [320, 375, 430, 768, 1024, 1440, 1920]) {
       ).toBe(true);
     }
     await page.locator("#work").scrollIntoViewIfNeeded();
-    for (const image of await page.locator("#work img").all()) {
+    for (const image of await page.locator("#work .project-visual img").all()) {
       await image.scrollIntoViewIfNeeded();
       await expect(image).toBeVisible();
       await expect
@@ -143,7 +143,7 @@ test("metadata, discovery routes and original resume are available", async ({
   await expect(page).toHaveTitle("Ahmet Nishefci — Full-Stack & AI Engineer");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
-    /^https:\/\/ahmet-nishefci\.vercel\.app\/?$/,
+    /^https:\/\/www\.ahmetnishefci\.com\/?$/,
   );
   const structured = JSON.parse(
     await page.locator('script[type="application/ld+json"]').innerText(),

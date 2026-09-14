@@ -47,9 +47,6 @@ export function About() {
         <a className="text-link" href={site.resume} download>
           Download résumé <ArrowDownToLine size={16} aria-hidden="true" />
         </a>
-        <span className="resume-note">
-          PDF · Previous edition; update forthcoming
-        </span>
       </div>
     </section>
   );

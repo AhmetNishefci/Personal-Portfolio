@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, Bluetooth, Smartphone } from "lucide-react";
+import { ArrowUpRight, Smartphone } from "lucide-react";
 import { projects, type Project } from "@/content/projects";
 import { SectionHeading } from "./sectionHeading";
 
@@ -8,13 +8,21 @@ function WaveVisual() {
     <div
       className="wave-visual"
       role="img"
-      aria-label="Illustration of Wave Nearby: two anonymous signals meeting through proximity. Product concept, not an app screenshot."
+      aria-label="Wave Nearby product illustration using its authentic hand mark: two anonymous signals meeting through proximity. This is not an app screenshot."
     >
       <div className="wave-visual-top">
         <span className="wave-wordmark">
           wave<span> nearby</span>
         </span>
         <span className="wave-ios">
+          <Image
+            className="wave-app-icon"
+            src="/projects/wave-app-icon.png"
+            alt=""
+            width={512}
+            height={512}
+            sizes="26px"
+          />
           <Smartphone size={13} aria-hidden="true" /> Built for iOS
         </span>
       </div>
@@ -25,7 +33,14 @@ function WaveVisual() {
         <div className="wave-signal signal-one" />
         <div className="wave-signal signal-two" />
         <span className="wave-center">
-          <Bluetooth size={34} strokeWidth={1.3} />
+          <Image
+            className="wave-hand"
+            src="/projects/wave-hand.png"
+            alt=""
+            width={538}
+            height={464}
+            sizes="52px"
+          />
         </span>
         <span className="wave-art-label">
           A little closer.

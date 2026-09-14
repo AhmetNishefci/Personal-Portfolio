@@ -33,9 +33,9 @@ The default `onboarding@resend.dev` sender is for Resend account testing and is 
 - `public/projects/`: optimized images served to visitors.
 - `assets/source-images/`: preserved original screenshots and portrait, outside the public web root.
 
-Wave uses an original CSS illustration of proximity, not a fabricated app screenshot. To replace it, add an authentic screenshot under `public/projects/` and set the Wave project's `image` property with its dimensions and useful alt text. The visual component already handles this slot. Do not substitute AirPop screenshots: it is a different product.
+Wave uses a product illustration of proximity with the authentic Wave hand mark and app icon. It is not presented as an app screenshot. To use real screens later, add authentic images under `public/projects/` and set the Wave project's `image` property with their dimensions and useful alt text. Do not substitute AirPop screenshots: it is a different product.
 
-The existing résumé PDF is unchanged and labeled as a previous edition. Replace `public/Ahmet_Nishefci_-_Software_Engineer.pdf` with the updated document, then remove the previous-edition note in `components/about.tsx`. If the filename changes, update `content/site.ts` and the résumé smoke test.
+The résumé is served from `public/Ahmet_Nishefci_-_Software_Engineer.pdf`. If its filename changes, update `content/site.ts` and the résumé smoke test.
 
 Images were resized and encoded as WebP using Sharp. CareFree is 1600×765 (128KB), Blue eSIM 1600×794 (45KB), and the portrait 320×400 (8KB). Next Image serves responsive variants with explicit sizes. The design uses system fonts, so builds do not depend on a font provider and visitors make no font requests.
 

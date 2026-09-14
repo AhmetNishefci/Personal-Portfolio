@@ -537,6 +537,12 @@ ul {
   font-size: 9px;
   color: #46573c;
 }
+.wave-app-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  box-shadow: 0 3px 8px #3017642b;
+}
 .wave-art {
   flex: 1;
   min-height: 320px;
@@ -574,6 +580,10 @@ ul {
   background: #243a27;
   color: #d2e1ba;
   box-shadow: 0 0 0 8px #263f260a;
+}
+.wave-hand {
+  width: 52px;
+  height: auto;
 }
 .wave-signal {
   width: 13px;
@@ -764,11 +774,6 @@ ul {
 .about-copy .text-link {
   margin-top: 23px;
   color: var(--accent);
-}
-.resume-note {
-  display: block;
-  color: var(--quiet);
-  font-size: 10px;
 }
 .contact-section {
   margin-top: 110px;
