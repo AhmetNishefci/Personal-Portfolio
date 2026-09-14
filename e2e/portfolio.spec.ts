@@ -135,7 +135,7 @@ test("server rejects a whitespace-only message without clearing it", async ({
   await expect(page.getByLabel("What are you working on?")).toBeFocused();
 });
 
-test("metadata, discovery routes and original resume are available", async ({
+test("metadata, discovery routes and current resume are available", async ({
   page,
   request,
 }) => {
@@ -158,7 +158,7 @@ test("metadata, discovery routes and original resume are available", async ({
     "/twitter-image",
     "/icon.svg",
     "/apple-icon.png",
-    "/Ahmet_Nishefci_-_Software_Engineer.pdf",
+    "/Ahmet_Nishefci_CV_Final.pdf",
   ]) {
     const response = await request.get(path);
     expect(response.status(), path).toBe(200);
