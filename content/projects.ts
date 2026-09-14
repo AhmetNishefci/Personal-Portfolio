@@ -21,8 +21,8 @@ export const projects: readonly Project[] = [
     focus:
       "Nearby-device discovery with Bluetooth Low Energy, anonymous interactions, mutual matching and social-profile sharing. Built with privacy controls, localization, themes, blocking and reporting, through to production iOS release.",
     tags: ["React Native", "Expo", "TypeScript", "Bluetooth LE"],
-    url: "https://apps.apple.com/us/app/wave-nearby/id6760919706",
-    linkLabel: "View on the App Store",
+    url: "https://www.wavenearby.com",
+    linkLabel: "Visit Wave Nearby",
     category: "Mobile product / iOS",
     // Add an authentic Wave screenshot here when available. AirPop is a different product.
   },

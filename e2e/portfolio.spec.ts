@@ -175,7 +175,7 @@ test("core content and project links remain available without JavaScript", async
     page.getByRole("heading", { name: "Built for the real world." }),
   ).toBeVisible();
   await expect(
-    page.getByRole("link", { name: "View on the App Store", exact: true }),
+    page.getByRole("link", { name: "Visit Wave Nearby", exact: true }),
   ).toBeVisible();
   const fallback = page.locator(".contact-form noscript p");
   await expect(fallback).toBeVisible();
