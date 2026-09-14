@@ -158,7 +158,7 @@ test("metadata, discovery routes and current resume are available", async ({
     "/twitter-image",
     "/icon.svg",
     "/apple-icon.png",
-    "/Ahmet_Nishefci_CV_Final.pdf",
+    "/Ahmet-Nishefci-Full-Stack-AI-Engineer-CV.pdf",
   ]) {
     const response = await request.get(path);
     expect(response.status(), path).toBe(200);
