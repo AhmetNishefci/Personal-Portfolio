@@ -66,7 +66,7 @@ The GitHub Actions workflow runs these checks on pushes and pull requests. No de
 
 Deploy as a Next.js application on Vercel or another Node-capable host, using Node 22, `npm ci`, and `npm run build`. Self-hosted startup is `npm start`. Although page content is prerendered, the contact Server Action requires a server runtime; do not configure a static export.
 
-Canonical identity is `https://ahmet-nishefci.vercel.app/`. Metadata includes Open Graph and Twitter images, a sitemap, robots, a monogram favicon, and Person/WebSite structured data. Update `content/site.ts` when moving domains.
+Canonical identity is `https://www.ahmetnishefci.com/`. Metadata includes Open Graph and Twitter images, a sitemap, robots, a monogram favicon, and Person/WebSite structured data. Update `content/site.ts` when moving domains.
 
 ### Migration verification
 

@@ -50,7 +50,7 @@ export default function Image() {
           color: "#a7ada0",
         }}
       >
-        ahmet-nishefci.vercel.app
+        www.ahmetnishefci.com
       </div>
     </div>,
     size,

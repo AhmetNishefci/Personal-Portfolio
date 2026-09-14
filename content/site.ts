@@ -1,7 +1,7 @@
 export const site = {
   name: "Ahmet Nishefci",
   role: "Full-Stack & AI Engineer",
-  url: "https://ahmet-nishefci.vercel.app",
+  url: "https://www.ahmetnishefci.com",
   email: "ahmetnishefcii@gmail.com",
   github: "https://github.com/AhmetNishefci",
   linkedin: "https://www.linkedin.com/in/ahmetnishefci/",
