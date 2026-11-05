@@ -19,8 +19,8 @@ export function Contact() {
             in mind?
           </h2>
           <p>
-            Let’s talk about your product, your team, or the engineering
-            challenge ahead.
+            Available for senior backend and full-stack work. Remote, contract or
+            employment.
           </p>
           <a className="contact-email" href={`mailto:${site.email}`}>
             {site.email}

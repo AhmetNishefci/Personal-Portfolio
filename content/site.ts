@@ -1,13 +1,13 @@
 export const site = {
   name: "Ahmet Nishefci",
-  role: "Full-Stack & AI Engineer",
+  role: "Senior Software Engineer",
   url: "https://www.ahmetnishefci.com",
   email: "ahmetnishefcii@gmail.com",
   github: "https://github.com/AhmetNishefci",
   linkedin: "https://www.linkedin.com/in/ahmetnishefci/",
-  resume: "/Ahmet-Nishefci-Full-Stack-AI-Engineer-CV.pdf",
+  resume: "/Ahmet-Nishefci-Senior-Software-Engineer-Contract.pdf",
   description:
-    "Full-Stack & AI Engineer building production software, cloud systems, and agentic AI applications with TypeScript, React, Next.js, Node.js, AWS, and modern AI tooling.",
+    "Senior software engineer, seven years. TypeScript, Node.js, PostgreSQL, AWS. Backend, billing automation and agentic AI. Remote, CET.",
 } as const;
 
 export const navigation = [

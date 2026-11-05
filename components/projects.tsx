@@ -89,7 +89,7 @@ export function Projects() {
         label="Selected work"
         title="Built for the real world."
       >
-        Three shipped products. Different contexts.{" "}
+        Different products. Different contexts.{" "}
         <br />
         The same end-to-end approach.
       </SectionHeading>

@@ -19,7 +19,7 @@ for (const width of [320, 375, 430, 768, 1024, 1440, 1920]) {
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
       "I build production",
     );
-    await expect(page.locator("#work article")).toHaveCount(3);
+    await expect(page.locator("#work article")).toHaveCount(6);
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,
@@ -140,7 +140,7 @@ test("metadata, discovery routes and current resume are available", async ({
   request,
 }) => {
   await page.goto("/");
-  await expect(page).toHaveTitle("Ahmet Nishefci — Full-Stack & AI Engineer");
+  await expect(page).toHaveTitle("Ahmet Nishefci — Senior Software Engineer");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     "href",
     /^https:\/\/www\.ahmetnishefci\.com\/?$/,
@@ -158,7 +158,7 @@ test("metadata, discovery routes and current resume are available", async ({
     "/twitter-image",
     "/icon.svg",
     "/apple-icon.png",
-    "/Ahmet-Nishefci-Full-Stack-AI-Engineer-CV.pdf",
+    "/Ahmet-Nishefci-Senior-Software-Engineer-Contract.pdf",
   ]) {
     const response = await request.get(path);
     expect(response.status(), path).toBe(200);

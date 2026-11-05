@@ -6,7 +6,7 @@ export function Intro() {
     <section className="hero container" id="home" aria-labelledby="hero-title">
       <div className="hero-topline">
         <p className="eyebrow">
-          <span className="status-dot" /> Full-Stack & AI Engineer
+          <span className="status-dot" /> Senior Software Engineer
         </p>
         <span className="hero-location">
           Based in Kosovo · Building globally
@@ -39,7 +39,7 @@ export function Intro() {
           </div>
         </div>
         <div className="hero-aside">
-          <span className="eyebrow">Currently at AIOS</span>
+          <span className="eyebrow">Available now — remote, CET, six hours of US ET overlap</span>
           <p>
             Engineering across{" "}
             <br />

@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className="container footer">
       <Link className="footer-brand" href="/#home">
-        Ahmet Nishefci<span>Full-Stack & AI Engineer</span>
+        Ahmet Nishefci<span>Senior Software Engineer</span>
       </Link>
       <p>© {new Date().getFullYear()} Ahmet Nishefci</p>
       <Link className="text-link" href="/#home">

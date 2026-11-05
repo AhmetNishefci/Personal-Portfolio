@@ -34,15 +34,19 @@ export function About() {
           whole picture.
         </h2>
         <p>
-          I’m a Full-Stack & AI Engineer focused on building production software
-          end-to-end. I enjoy taking complex products from architecture and
-          implementation through deployment, operation and continuous
-          improvement.
+          I&apos;m a senior software engineer who builds backend and full-stack systems
+          for products that have to work at volume. Most recently I was a core
+          engineer at Fella Health (YC-backed, operating as AIOS) through 40× growth
+          to 200,000+ patients, building the patient marketplace, multi-tenant
+          infrastructure and billing automation.
         </p>
         <p>
-          My recent work spans healthcare platforms, AI-powered automation,
-          asynchronous systems, multi-tenant products, billing infrastructure,
-          mobile products and customer-facing applications.
+          AIOS did a company-wide layoff and I was one of the cuts. My
+          VP of Engineering and my product manager both wrote me public
+          recommendations, and my VP offered to take reference calls directly. I
+          work CET with six hours of US ET overlap and invoice through my own
+          company. I&apos;m looking for senior backend or full-stack work on a product
+          with real scale.
         </p>
         <a className="text-link" href={site.resume} download>
           Download résumé <ArrowDownToLine size={16} aria-hidden="true" />

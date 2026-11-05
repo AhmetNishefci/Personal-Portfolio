@@ -1,4 +1,4 @@
-# Ahmet Nishefci — Full-Stack & AI Engineer
+# Ahmet Nishefci — Senior Software Engineer
 
 A dark, product-focused portfolio built with Next.js App Router, React and TypeScript. The homepage is statically prerendered; navigation and the contact form are the only interactive client components. Styling uses plain CSS with semantic design tokens. There is no animation framework, UI library, global state store, database or CMS.
 
@@ -24,7 +24,7 @@ The default `onboarding@resend.dev` sender is for Resend account testing and is 
 ## Content and assets
 
 - `content/site.ts`: identity, navigation, social links, canonical URL, résumé path.
-- `content/projects.ts`: exactly three products: Wave Nearby, CareFree, Blue eSIM.
+- `content/projects.ts`: six projects: Wave Nearby, Relay, Action Item Extractor, Magnivis, Blue eSIM, CareFree.
 - `content/experience.ts`: employment history and four engineering capability groups.
 - `components/`: server-rendered sections, with client navigation and contact form.
 - `app/globals.css`: design tokens, responsive layouts and reduced-motion handling.
@@ -35,7 +35,7 @@ The default `onboarding@resend.dev` sender is for Resend account testing and is 
 
 Wave uses a product illustration of proximity with the authentic Wave hand mark and app icon. It is not presented as an app screenshot. To use real screens later, add authentic images under `public/projects/` and set the Wave project's `image` property with their dimensions and useful alt text. Do not substitute AirPop screenshots: it is a different product.
 
-The résumé is served from `public/Ahmet-Nishefci-Full-Stack-AI-Engineer-CV.pdf`. If its filename changes, update `content/site.ts` and the résumé smoke test.
+The résumé is served from `public/Ahmet-Nishefci-Senior-Software-Engineer-Contract.pdf`. If its filename changes, update `content/site.ts` and the résumé smoke test.
 
 Images were resized and encoded as WebP using Sharp. CareFree is 1600×765 (128KB), Blue eSIM 1600×794 (45KB), and the portrait 320×400 (8KB). Next Image serves responsive variants with explicit sizes. The design uses system fonts, so builds do not depend on a font provider and visitors make no font requests.
 

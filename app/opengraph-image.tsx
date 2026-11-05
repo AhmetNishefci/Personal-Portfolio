@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 export const alt =
-  "Ahmet Nishefci — Full-Stack & AI Engineer. Production software and AI-powered systems, end-to-end.";
+  "Ahmet Nishefci — Senior Software Engineer. Production software and AI-powered systems, end-to-end.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function Image() {
@@ -26,7 +26,7 @@ export default function Image() {
         }}
       >
         <span>Ahmet Nishefci</span>
-        <span style={{ color: "#bcce9c" }}>Full-Stack & AI Engineer</span>
+        <span style={{ color: "#bcce9c" }}>Senior Software Engineer</span>
       </div>
       <div
         style={{

@@ -30,7 +30,15 @@ export function Experience() {
                   <span className="status-dot" role="img" aria-label="Current role" />
                 )}
               </h3>
-              <p className="role-title">{role.role}</p>
+              <p className="role-title">
+                {role.role}
+                {role.note && (
+                  <>
+                    <br />
+                    {role.note}
+                  </>
+                )}
+              </p>
             </div>
             <div className="experience-content">
               <p className="experience-summary">{role.summary}</p>
