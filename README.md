@@ -24,7 +24,7 @@ The default `onboarding@resend.dev` sender is for Resend account testing and is 
 ## Content and assets
 
 - `content/site.ts`: identity, navigation, social links, canonical URL, résumé path.
-- `content/projects.ts`: six projects: Wave Nearby, Relay, Action Item Extractor, Magnivis, Blue eSIM, CareFree.
+- `content/projects.ts`: seven projects: Wave Nearby, Mailflow Contract, Relay, Action Item Extractor, Magnivis, Blue eSIM, CareFree.
 - `content/experience.ts`: employment history and four engineering capability groups.
 - `components/`: server-rendered sections, with client navigation and contact form.
 - `app/globals.css`: design tokens, responsive layouts and reduced-motion handling.

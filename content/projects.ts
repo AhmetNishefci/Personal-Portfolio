@@ -27,6 +27,25 @@ export const projects: readonly Project[] = [
     // Add an authentic Wave screenshot here when available. AirPop is a different product.
   },
   {
+    id: "mailflow-contract",
+    name: "Mailflow Contract",
+    subtitle: "Developer Preview · MIT License",
+    description:
+      "An experimental, dependency-free TypeScript library for transactional email testing, featuring declarative assertions, identity-based message comparison, and structured regression diagnostics.",
+    focus:
+      "Type-safe comparison and assertion APIs with order-independent message matching. Classifies missing, duplicate, unexpected, and mismatched messages. Zero runtime dependencies and 17 passing tests.",
+    tags: ["TypeScript", "Node.js", "Vitest", "pnpm"],
+    url: "https://github.com/AhmetNishefci/mailflow-contract",
+    linkLabel: "View on GitHub",
+    category: "Open Source · Developer Tools",
+    image: {
+      src: "/projects/mailflow-contract.webp",
+      width: 1600,
+      height: 800,
+      alt: "Illustrated terminal diagnostics for Mailflow Contract showing four message classifications and a 17-test passing summary",
+    },
+  },
+  {
     id: "relay",
     name: "Relay",
     subtitle: "Peer-to-peer field notebook",

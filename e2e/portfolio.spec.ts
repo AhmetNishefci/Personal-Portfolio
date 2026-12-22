@@ -19,7 +19,13 @@ for (const width of [320, 375, 430, 768, 1024, 1440, 1920]) {
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
       "I build production",
     );
-    await expect(page.locator("#work article")).toHaveCount(6);
+    await expect(page.locator("#work article")).toHaveCount(7);
+    await expect(
+      page.locator(".project-mailflow-contract").getByRole("link", {
+        name: "View on GitHub",
+        exact: true,
+      }),
+    ).toHaveAttribute("href", "https://github.com/AhmetNishefci/mailflow-contract");
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,
