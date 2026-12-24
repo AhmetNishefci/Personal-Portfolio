@@ -5,7 +5,7 @@ export const site = {
   email: "ahmetnishefcii@gmail.com",
   github: "https://github.com/AhmetNishefci",
   linkedin: "https://www.linkedin.com/in/ahmetnishefci/",
-  resume: "/Ahmet-Nishefci-Senior-Software-Engineer-Contract.pdf",
+  resume: "/Ahmet-Nishefci-Senior-Software-Engineer.pdf",
   description:
     "Senior software engineer, seven years. TypeScript, Node.js, PostgreSQL, AWS. Backend, billing automation and agentic AI. Remote, CET.",
 } as const;
